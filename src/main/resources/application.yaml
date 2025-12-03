@@ -1,0 +1,32 @@
+spring:
+  application:
+    name: volunteerhub
+  datasource:
+    url: jdbc:postgresql://localhost:5432/volunteer_hub
+    username: postgres
+    password: 1234
+    driver-class-name: org.postgresql.Driver
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+app:
+  jwt:
+    secret: trucdnd654651564848947984654das9846dsfa
+    expiration-ms: 3600000000
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info
+  endpoint:
+    health:
+      show-details: never
+      access: unrestricted
+logging:
+  level:
+    org.springframework.boot.actuate: DEBUG
+    org.springframework.security: DEBUG
